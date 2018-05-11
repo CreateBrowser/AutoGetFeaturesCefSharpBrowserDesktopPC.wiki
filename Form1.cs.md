@@ -1,7 +1,7 @@
 > # **Form1.cs**
 
 /// <summary>
-/// Arabic | العربية | English - Main |
+/// Arabic & الإنجليزية | العربية & English |
 /// </summary>
 
 
