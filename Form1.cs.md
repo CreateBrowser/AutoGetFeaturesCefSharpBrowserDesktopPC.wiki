@@ -1,8 +1,11 @@
 > # **Form1.cs**
 
-/// <summary>
-/// Arabic & الإنجليزية | العربية & English |
-/// </summary>
+<summary>
+
+>  العربية | الإنجليزية  
+>  Arabic | English
+
+</summary>
 
 
 // using Xilium
