@@ -1,7 +1,8 @@
-
-Handler/Extension/Extension.cs
+**Handler/Extension/Extension.cs**
 
 <cs>
+
+using CefSharp;
 
 using System;
 
@@ -13,7 +14,6 @@ using System.Text;
 
 using System.Threading.Tasks;
 
-using CefSharp;
 
 namespace Example.Handler.Extension {
 
