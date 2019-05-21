@@ -140,3 +140,5 @@
 
                 
 </cs> 
+
+## ChromiumWebBrowser.RequestContext.SetPreference
