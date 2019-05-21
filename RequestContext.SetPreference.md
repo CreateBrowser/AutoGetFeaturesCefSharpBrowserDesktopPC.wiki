@@ -13,7 +13,7 @@
 
             string errorMessage;
 
-            string errorExtension;
+            string errorNew;
 
             Cef.UIThreadTaskFactory.StartNew(delegate
             {
@@ -76,10 +76,10 @@
                 ChromiumWebBrowser.RequestContext.SetPreference("protocol_handler.excluded_schemes", true, out errorMessage);
 
                 //
-                ChromiumWebBrowser.RequestContext.SetPreference("default_apps_installed", true, out errorExtension);
+                ChromiumWebBrowser.RequestContext.SetPreference("default_apps_installed", true, out errorNew);
                 ChromiumWebBrowser.RequestContext.SetPreference("default_apps", true, out error);
                 ChromiumWebBrowser.RequestContext.SetPreference("apps_promo_counter", true, out error);
-                ChromiumWebBrowser.RequestContext.SetPreference("intl.app_locale", true, out errorExtension);
+                ChromiumWebBrowser.RequestContext.SetPreference("intl.app_locale", true, out errorNew);
                 ChromiumWebBrowser.RequestContext.SetPreference("component_updater.state", true, out errorMessage);
 
                 // The metrics client GUID and session ID.
