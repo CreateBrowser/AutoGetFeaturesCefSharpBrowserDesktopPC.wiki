@@ -4,6 +4,14 @@
 
 #### `CefSharp.exe --enable-widevine-cdm --cache-path=c:\temp\cache`
 
+---
+# CS > (C#)
+***
+            Cef.RegisterWidevineCdm(@"WidevineCdm");
+            Cef.RegisterWidevineCdmAsync(@"WidevineCdm");
+
+            settings.CefCommandLineArgs.Add("enable-widevine", "1");
+            settings.CefCommandLineArgs.Add("enable-widevine-cdm", "1");
 ***
 # Add support for Widevine CDM C++
 
