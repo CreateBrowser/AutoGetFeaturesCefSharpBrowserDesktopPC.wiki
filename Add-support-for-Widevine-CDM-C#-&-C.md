@@ -27,7 +27,12 @@ WIDEVINE_CDM_IS_COMPONENT (defined in third_party/widevine/cdm/widevine_cdm_comm
 
 [2] libwidevinecdm.dylib, widevinecdm.dll, libwidevinecdm.so, widevinecdmadapter.plugin, widevinecdmadapter.dll, libwidevinecdmadapter.so
 
+***
+# Download
+---
+
 [widevine.patch](https://bitbucket.org/chromiumembedded/cef/issues/attachments/1631/chromiumembedded/cef/1440096682.7/1631/widevine.patch)
+***
 
 1. Build CEF/Chromium with support for proprietary codecs.
 set GYP_DEFINES=proprietary_codecs=1 ffmpeg_branding=Chrome
