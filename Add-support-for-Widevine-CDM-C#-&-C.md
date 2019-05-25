@@ -4,6 +4,7 @@
 
 #### `CefSharp.exe --enable-widevine-cdm --cache-path=c:\temp\cache`
 
+***
 # Add support for Widevine CDM C++
 
 [Add support for Widevine CDM](https://bitbucket.org/chromiumembedded/cef/issues/1631/add-support-for-widevine-cdm)
@@ -32,13 +33,16 @@ WIDEVINE_CDM_IS_COMPONENT (defined in third_party/widevine/cdm/widevine_cdm_comm
 set GYP_DEFINES=proprietary_codecs=1 ffmpeg_branding=Chrome
 
 2. Run cefclient with CDM support and cache path.
+---
 
 Windows:
 
 cefclient.exe --enable-widevine-cdm --cache-path=c:\temp\cache
+
 OS X:
 
 open cefclient.app --args --enable-widevine-cdm --cache-path=/Users/marshall/temp/cache
+
 Linux:
 
 cefclient --widevine-cdm-path=/opt/google/stable --widevine-cdm-version=1.4.8.824 --cache-path=/home/marshall/temp/cache
