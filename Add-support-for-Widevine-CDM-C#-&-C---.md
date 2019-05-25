@@ -1,5 +1,8 @@
 # Add support for Widevine CDM C#
 
+Windows:
+
+CefSharp.exe --enable-widevine-cdm --cache-path=c:\temp\cache
 
 # Add support for Widevine CDM C++
 
