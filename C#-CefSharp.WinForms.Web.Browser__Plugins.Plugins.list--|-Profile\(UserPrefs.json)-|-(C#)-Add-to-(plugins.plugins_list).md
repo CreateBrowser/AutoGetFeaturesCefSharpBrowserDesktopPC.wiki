@@ -38,3 +38,7 @@ Cef.UIThreadTaskFactory.StartNew(delegate
   #endregion
 
 ```
+
+```PHP
+[C# CefSharp.WinForms.Web.Browser__Plugins.Plugins.list  | Profile\(UserPrefs.json) | (C#) Add to (plugins.plugins_list)]
+```
