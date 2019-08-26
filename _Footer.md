@@ -15,23 +15,28 @@
 ***
 ``` 
 
-
+```
 Anyone got an answer for my question above re loading a page into the control when the WPF TabItem it is on it doesn't have focus?
 
-@nzmike99 The default ``WPF TabControl`` isn't really suitable for hosting a browser, see 
+@nzmike99 The default `WPF TabControl` isn't really suitable for hosting a browser, see 
 
 <!--https://stackoverflow.com/questions/9794151/stop-tabcontrol-from-recreating-its-children -->
 
 [The default (WPF) TabControl](https://stackoverflow.com/questions/9794151/stop-tabcontrol-from-recreating-its-children)
+```
 
----
-```txt
+
+
+
 When I add the ChromiumWebBrowserWithScreenshotSupport.cs file to the CefSharp.Wpf.Example project it needs the "using GalaSoft.MvvmLight.Command; " dependency which destroys the project with errors
 
 @jeremiahjordani_twitter You could use any Delegate/RelayCommand implementation you like. Pretty common for WPF apps to have one.
 
 If you don't have one then just change the access modifier for the paramaterless TakeScreenshot so it's usable in your instance. The command is entirely optional.
 ```
+
+
+***
 
 ```C#
 
