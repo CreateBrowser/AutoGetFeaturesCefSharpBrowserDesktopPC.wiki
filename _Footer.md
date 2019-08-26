@@ -11,7 +11,15 @@
     }
 ```
 ***
-#### WPF 
+> #### WPF 
+```txt
+When I add the ChromiumWebBrowserWithScreenshotSupport.cs file to the CefSharp.Wpf.Example project it needs the "using GalaSoft.MvvmLight.Command; " dependency which destroys the project with errors
+
+@jeremiahjordani_twitter You could use any Delegate/RelayCommand implementation you like. Pretty common for WPF apps to have one.
+
+If you don't have one then just change the access modifier for the paramaterless TakeScreenshot so it's usable in your instance. The command is entirely optional.
+```
+
 ```C#
 
     private void /*Btn*/Sceenshot_Click(object sender, RoutedEventArgs e)
