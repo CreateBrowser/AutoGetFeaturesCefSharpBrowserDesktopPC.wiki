@@ -11,7 +11,20 @@
     }
 ```
 ***
-> #### WPF 
+* # ``wpf``
+***
+``` 
+
+
+Anyone got an answer for my question above re loading a page into the control when the WPF TabItem it is on it doesn't have focus?
+
+@nzmike99 The default ``WPF TabControl`` isn't really suitable for hosting a browser, see 
+
+<!--https://stackoverflow.com/questions/9794151/stop-tabcontrol-from-recreating-its-children -->
+
+[The default (WPF) TabControl](https://stackoverflow.com/questions/9794151/stop-tabcontrol-from-recreating-its-children)
+
+---
 ```txt
 When I add the ChromiumWebBrowserWithScreenshotSupport.cs file to the CefSharp.Wpf.Example project it needs the "using GalaSoft.MvvmLight.Command; " dependency which destroys the project with errors
 
