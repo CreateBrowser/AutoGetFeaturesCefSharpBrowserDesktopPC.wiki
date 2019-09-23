@@ -1,5 +1,5 @@
 
-### [Other files _(XML)_ browscap.xml (80,509 KB)](https://browscap.org/)
+### [Other files _(XML)_ browscap.xml (80,509 KB)](http://browscap.org/stream?q=BrowsCapXML)
 
 > ###### This is the standard version of browscap.ini file in XML format.
 
